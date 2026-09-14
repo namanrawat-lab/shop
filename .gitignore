@@ -1,0 +1,10 @@
+# Downloaded by Composer: never commit these
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/libraries/
+# Uploaded files and local settings stay on each server
+/web/sites/*/files/
+/web/sites/*/settings.local.php
+.env

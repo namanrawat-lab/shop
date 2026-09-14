@@ -1,0 +1,29 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "68550ec87bad0f45ef21bdc0a129a919",
+    "packages": [
+        {
+            "name": "composer/installers",
+            "version": "v2.3.0"
+        },
+        {
+            "name": "drupal/core-composer-scaffold",
+            "version": "11.2.8"
+        },
+        {
+            "name": "drupal/core-recommended",
+            "version": "11.2.8"
+        },
+        {
+            "name": "drush/drush",
+            "version": "13.6.2"
+        }
+    ],
+    "packages-dev": [],
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

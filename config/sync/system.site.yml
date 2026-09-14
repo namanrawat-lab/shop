@@ -1,0 +1,6 @@
+name: 'Acme Shop'
+mail: shop@example.com
+slogan: 'Good things, delivered'
+page:
+  front: /node
+default_langcode: en

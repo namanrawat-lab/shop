@@ -1,0 +1,21 @@
+{
+    "name": "acme-shop/shop",
+    "description": "The Acme online shop, built on Drupal",
+    "type": "project",
+    "license": "proprietary",
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        }
+    ],
+    "require": {
+        "composer/installers": "^2.3",
+        "drupal/core-composer-scaffold": "^11.2",
+        "drupal/core-recommended": "^11.2",
+        "drush/drush": "^13.6"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
