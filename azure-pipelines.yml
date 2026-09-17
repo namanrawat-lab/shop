@@ -1,0 +1,14 @@
+# Azure Pipelines: builds the shop on every push to main and on version tags.
+trigger:
+  branches:
+    include: [main]
+  tags:
+    include: ['v*']
+pool:
+  vmImage: ubuntu-24.04
+steps:
+  - checkout: self
+  - script: composer install --no-dev --prefer-dist
+    displayName: Install PHP packages
+  - script: bash tests/run.sh
+    displayName: Run the build checks
