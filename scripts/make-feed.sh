@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Builds the Google Shopping feed: one line per product, price including 18% GST.
+# Usage: scripts/make-feed.sh products.csv   (columns: sku,name,price in paise before GST)
+set -euo pipefail
+awk -F, 'NR > 1 {
+  paise = int(($3 * 118 + 50) / 100)   # add 18% GST, rounded to the nearest paisa
+  printf "%s,%d.%02d\n", $1, paise / 100, paise % 100
+}' "$1"
