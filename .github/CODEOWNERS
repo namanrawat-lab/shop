@@ -1,0 +1,6 @@
+# Reviews are requested automatically from these owners.
+*                     @acme-shop/web-team
+/config/sync/          @acme-shop/drupal-leads
+/scripts/              @acme-shop/devops
+/azure-pipelines.yml   @acme-shop/devops
+/.github/              @acme-shop/devops
