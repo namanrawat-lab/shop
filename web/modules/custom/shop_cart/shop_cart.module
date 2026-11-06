@@ -1,3 +1,4 @@
 <?php
 
 // Cart rules for the Acme shop.
+function shop_cart_last_address(): array { return []; }  // remember the last delivery address
