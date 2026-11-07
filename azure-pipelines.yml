@@ -12,3 +12,7 @@ steps:
     displayName: Install PHP packages
   - script: bash tests/run.sh
     displayName: Run the build checks
+  - script: scripts/make-feed.sh tests/products.csv > $(Build.ArtifactStagingDirectory)/feed.csv
+    displayName: Build the shopping feed
+  - publish: $(Build.ArtifactStagingDirectory)
+    artifact: feed
