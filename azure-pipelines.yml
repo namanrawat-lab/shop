@@ -16,3 +16,6 @@ steps:
     displayName: Build the shopping feed
   - publish: $(Build.ArtifactStagingDirectory)
     artifact: feed
+pr:
+  branches:
+    include: [main]
