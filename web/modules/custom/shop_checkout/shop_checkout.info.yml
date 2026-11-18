@@ -1,0 +1,4 @@
+name: Shop checkout
+type: module
+core_version_requirement: ^11
+package: Acme
