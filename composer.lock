@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "68550ec87bad0f45ef21bdc0a129a919",
+    "content-hash": "a3e80380dc80dae6b5ccd7f1bba35990",
     "packages": [
         {
             "name": "composer/installers",
@@ -17,6 +17,10 @@
         {
             "name": "drupal/core-recommended",
             "version": "11.2.8"
+        },
+        {
+            "name": "drupal/redis",
+            "version": "1.10.0"
         },
         {
             "name": "drush/drush",

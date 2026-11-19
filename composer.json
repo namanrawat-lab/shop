@@ -13,6 +13,7 @@
         "composer/installers": "^2.3",
         "drupal/core-composer-scaffold": "^11.2",
         "drupal/core-recommended": "^11.2",
+        "drupal/redis": "^1.10",
         "drush/drush": "^13.6"
     },
     "config": {

@@ -14,3 +14,6 @@ $settings['trusted_host_patterns'] = ['^shop\.example\.com$'];
 if (file_exists(__DIR__ . '/settings.local.php')) {
   include __DIR__ . '/settings.local.php';
 }
+
+$settings['redis.connection']['host'] = getenv('REDIS_HOST');
+$settings['cache']['default'] = 'cache.backend.redis';
