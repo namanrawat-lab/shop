@@ -11,6 +11,7 @@
     ],
     "require": {
         "composer/installers": "^2.3",
+        "drupal/address": "^2.0",
         "drupal/core-composer-scaffold": "^11.2",
         "drupal/core-recommended": "^11.2",
         "drush/drush": "^13.6"

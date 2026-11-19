@@ -4,11 +4,15 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "68550ec87bad0f45ef21bdc0a129a919",
+    "content-hash": "be17c9fb064ee095fa18d39659cd626a",
     "packages": [
         {
             "name": "composer/installers",
             "version": "v2.3.0"
+        },
+        {
+            "name": "drupal/address",
+            "version": "2.0.4"
         },
         {
             "name": "drupal/core-composer-scaffold",
