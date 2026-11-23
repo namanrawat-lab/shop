@@ -1,2 +1,3 @@
 .button { min-height: 48px; }  /* bigger buttons on phones */
 .cart-gst { font-size: .9rem; }  /* show GST on the cart page */
+.logo { width: 140px; height: auto; }  /* Safari stretched the logo */
