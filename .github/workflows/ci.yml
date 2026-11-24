@@ -7,9 +7,11 @@ on:
 permissions:
   contents: read
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - name: Run the build checks
         run: bash tests/run.sh
+      - name: Run the checkout tests
+        run: bash web/modules/custom/shop_checkout/tests/run.sh
