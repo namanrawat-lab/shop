@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- New one-page checkout
 
 ## 4.11.0 - 2026-11-05
 - Order confirmation email
