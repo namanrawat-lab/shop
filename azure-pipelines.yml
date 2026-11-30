@@ -19,3 +19,5 @@ steps:
 pr:
   branches:
     include: [main]
+  - script: scripts/deploy.sh --check
+    displayName: Deploy checks
