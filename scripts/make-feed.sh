@@ -7,3 +7,4 @@ awk -F, 'NR > 1 {
   paise = int($3 * 118 / 100)   # add 18% GST
   printf "%s,%d.%02d\n", $1, paise / 100, paise % 100
 }' "$1"
+# Merchant Center downloads the feed every night at 02:00 from the pipeline's artifact.
