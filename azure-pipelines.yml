@@ -16,3 +16,8 @@ steps:
     displayName: Build the shopping feed
   - publish: $(Build.ArtifactStagingDirectory)
     artifact: feed
+pr:
+  branches:
+    include: [main]
+  - script: scripts/deploy.sh --check
+    displayName: Deploy checks

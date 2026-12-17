@@ -3,3 +3,6 @@
 // Cart rules for the Acme shop.
 function shop_cart_last_address(): array { return []; }  // remember the last delivery address
 const SHOP_CART_FREE_DELIVERY_FROM = 99900;  // free delivery above Rs 999, in paise
+function shop_cart_round_delivery(int $paise): int { return (int) round($paise, -2); }
+function shop_cart_savings(int $was, int $now): int { return max(0, $was - $now); }  // show savings on sale items
+function shop_cart_keep_coupon(): void {}  // keep the coupon after login

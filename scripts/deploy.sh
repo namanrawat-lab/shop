@@ -9,5 +9,6 @@ if grep -n "$(printf '\t')" config/sync/*.yml; then
 fi
 echo "Checks passed."
 [ "${1:-}" = --check ] && exit 0
+echo "Deploying $(git describe --tags --always)"
 composer install --no-dev --optimize-autoloader
 vendor/bin/drush deploy -y
