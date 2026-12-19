@@ -1,9 +1,11 @@
 # Changelog
 
 ## Unreleased
+- New one-page checkout
 - Redis cache for faster pages
 - Free delivery above Rs 999
 - Bigger buttons on phones
+
 
 ## 4.11.0 - 2026-11-05
 - Order confirmation email

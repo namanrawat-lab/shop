@@ -13,3 +13,5 @@ jobs:
       - uses: actions/checkout@v7
       - name: Run the build checks
         run: bash tests/run.sh
+      - name: Run the checkout tests
+        run: bash web/modules/custom/shop_checkout/tests/run.sh
