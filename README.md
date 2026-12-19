@@ -8,3 +8,5 @@ composer install
 vendor/bin/drush site:install --existing-config
 
 Before a release, follow docs/release-checklist.md.
+
+Test: ruleset check.
